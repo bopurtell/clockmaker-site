@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 600" width="820" height="600" font-family="Arial, Helvetica, sans-serif">
+  <title>ASIC design flow from requirements to production silicon</title>
+  <rect width="820" height="600" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="as" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#1f2937"/></marker></defs>
+<text x="410" y="26" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">ASIC design flow: from requirements to production silicon</text>
+<rect x="10" y="44" width="800" height="96" rx="10" fill="#f9fafb" stroke="#9ca3af" stroke-dasharray="6 4"/>
+<text x="798" y="62" font-size="12" font-weight="bold" fill="#4b5563" text-anchor="end">Stage 1: Specification and architecture</text>
+<rect x="60" y="70" width="180" height="52" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="150.0" y="93.0" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">Requirements</text>
+<text x="150.0" y="109.0" font-size="11" fill="#374151" text-anchor="middle">customer, market, PPA targets</text>
+<rect x="320" y="70" width="180" height="52" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="410.0" y="93.0" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">Specification</text>
+<text x="410.0" y="109.0" font-size="11" fill="#374151" text-anchor="middle">functions, interfaces</text>
+<rect x="580" y="70" width="180" height="52" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="670.0" y="93.0" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">Architecture</text>
+<text x="670.0" y="109.0" font-size="11" fill="#374151" text-anchor="middle">blocks, clocks, power, memory</text>
+<polyline points="240,96 318,96" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#ar)"/>
+<polyline points="500,96 578,96" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#ar)"/>
+<polyline points="670,126 670,152 110,152 110,184" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="10" y="160" width="800" height="176" rx="10" fill="#f9fafb" stroke="#9ca3af" stroke-dasharray="6 4"/>
+<text x="798" y="178" font-size="12" font-weight="bold" fill="#4b5563" text-anchor="end">Stage 2, front end: RTL to gate-level netlist</text>
+<rect x="30" y="186" width="160" height="56" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="110.0" y="211.0" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">RTL design</text>
+<text x="110.0" y="227.0" font-size="11" fill="#374151" text-anchor="middle">Verilog / SystemVerilog</text>
+<rect x="230" y="186" width="160" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="310.0" y="211.0" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">Logic synthesis</text>
+<text x="310.0" y="227.0" font-size="11" fill="#374151" text-anchor="middle">RTL + SDC to netlist</text>
+<rect x="430" y="186" width="160" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="510.0" y="211.0" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">DFT insertion</text>
+<text x="510.0" y="227.0" font-size="11" fill="#374151" text-anchor="middle">scan chains, BIST, ATPG</text>
+<rect x="630" y="186" width="160" height="56" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+<text x="710.0" y="211.0" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">Equivalence check</text>
+<text x="710.0" y="227.0" font-size="11" fill="#374151" text-anchor="middle">netlist = RTL ?</text>
+<rect x="30" y="268" width="360" height="56" rx="8" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+<text x="210.0" y="293.0" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">Functional verification</text>
+<text x="210.0" y="309.0" font-size="11" fill="#374151" text-anchor="middle">simulation (UVM), formal, emulation: runs alongside RTL design</text>
+<polyline points="190,214 228,214" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#ar)"/>
+<polyline points="390,214 428,214" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#ar)"/>
+<polyline points="590,214 628,214" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#ar)"/>
+<polyline points="110,244 110,266" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#ar)" marker-start="url(#as)"/>
+<text x="118" y="259" font-size="10" fill="#6b7280" text-anchor="start">bugs and fixes</text>
+<polyline points="710,242 710,348 81,348 81,388" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="10" y="360" width="800" height="96" rx="10" fill="#f9fafb" stroke="#9ca3af" stroke-dasharray="6 4"/>
+<text x="798" y="378" font-size="12" font-weight="bold" fill="#4b5563" text-anchor="end">Stage 2, back end: netlist to GDSII</text>
+<rect x="22" y="390" width="118" height="52" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="81.0" y="413.0" font-size="12" font-weight="bold" fill="#111827" text-anchor="middle">Floorplan</text>
+<text x="81.0" y="429.0" font-size="11" fill="#374151" text-anchor="middle">macros, power grid</text>
+<rect x="152" y="390" width="118" height="52" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="211.0" y="413.0" font-size="12" font-weight="bold" fill="#111827" text-anchor="middle">Placement</text>
+<text x="211.0" y="429.0" font-size="11" fill="#374151" text-anchor="middle">standard cells</text>
+<polyline points="140,416 150,416" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="282" y="390" width="118" height="52" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="341.0" y="413.0" font-size="12" font-weight="bold" fill="#111827" text-anchor="middle">Clock tree</text>
+<text x="341.0" y="429.0" font-size="11" fill="#374151" text-anchor="middle">CTS, low skew</text>
+<polyline points="270,416 280,416" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="412" y="390" width="118" height="52" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="471.0" y="413.0" font-size="12" font-weight="bold" fill="#111827" text-anchor="middle">Routing</text>
+<text x="471.0" y="429.0" font-size="11" fill="#374151" text-anchor="middle">metal layers</text>
+<polyline points="400,416 410,416" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="542" y="390" width="118" height="52" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+<text x="601.0" y="413.0" font-size="12" font-weight="bold" fill="#111827" text-anchor="middle">Sign-off</text>
+<text x="601.0" y="429.0" font-size="11" fill="#374151" text-anchor="middle">STA, DRC/LVS, IR/EM</text>
+<polyline points="530,416 540,416" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="672" y="390" width="118" height="52" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="731.0" y="413.0" font-size="12" font-weight="bold" fill="#111827" text-anchor="middle">Tapeout</text>
+<text x="731.0" y="429.0" font-size="11" fill="#374151" text-anchor="middle">GDSII to foundry</text>
+<polyline points="660,416 670,416" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#ar)"/>
+<polyline points="731,442 731,468 115,468 115,510" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="10" y="480" width="800" height="104" rx="10" fill="#f9fafb" stroke="#9ca3af" stroke-dasharray="6 4"/>
+<text x="798" y="498" font-size="12" font-weight="bold" fill="#4b5563" text-anchor="end">Stage 3: Fabrication and validation</text>
+<rect x="30" y="512" width="170" height="56" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="115.0" y="537.0" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">Fabrication</text>
+<text x="115.0" y="553.0" font-size="11" fill="#374151" text-anchor="middle">masks, wafers</text>
+<rect x="225" y="512" width="170" height="56" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="310.0" y="537.0" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">Test and packaging</text>
+<text x="310.0" y="553.0" font-size="11" fill="#374151" text-anchor="middle">ATE runs ATPG patterns</text>
+<rect x="420" y="512" width="170" height="56" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="505.0" y="537.0" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">Post-silicon</text>
+<text x="505.0" y="553.0" font-size="11" fill="#374151" text-anchor="middle">bring-up, validation</text>
+<rect x="615" y="512" width="170" height="56" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="700.0" y="537.0" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">Production</text>
+<text x="700.0" y="553.0" font-size="11" fill="#374151" text-anchor="middle">volume shipment</text>
+<polyline points="200,540 223,540" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#ar)"/>
+<polyline points="395,540 418,540" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#ar)"/>
+<polyline points="590,540 613,540" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#ar)"/>
+</svg>
